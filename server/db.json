@@ -1,0 +1,19 @@
+{
+  "emp": [
+    {
+      "des": "ui",
+      "name": "Varma",
+      "job": "software"
+    },
+    {
+      "des": "Ui",
+      "name": "Vikram",
+      "job": "software"
+    },
+      {
+      "des": "Ui",
+      "name": "Teja",
+      "job": "software"
+    }
+  ]
+}
